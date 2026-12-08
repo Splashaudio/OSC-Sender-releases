@@ -7,7 +7,7 @@ OSC Sender is an app for sending Open Sound Control (OSC) messages over UDP, to 
 ## Mac
 
 - Needs macOS 13 (Ventura) or later on Apple silicon (M1 or newer).
-- Download `OSC-Sender-mac-<version>.zip` (for example `OSC-Sender-mac-1.5.zip`), unzip it, and move **OSC_Sender.app** to Applications.
+- Download `OSC-Sender-mac-<version>.zip` (for example `OSC-Sender-mac-1.8.0.zip`), unzip it, and move **OSC_Sender.app** to Applications.
 - The first time you open it, macOS may say it's from an unidentified developer. Right-click (or Control-click) the app, choose **Open**, then **Open** again. Or go to System Settings ▸ Privacy & Security and click **Open Anyway**.
 
 ## Windows
@@ -16,7 +16,7 @@ OSC Sender is an app for sending Open Sound Control (OSC) messages over UDP, to 
 - Download `OSC-Sender-windows-<version>.zip`, extract it (right-click the zip, choose **Extract All**), and run **OSC_Sender.exe**.
 - If Windows SmartScreen warns about an unknown publisher, click **More info** ▸ **Run anyway**.
 
-The Windows download is currently **version 1.0**. It sends single or repeating OSC messages with one argument type at a time, but doesn't yet have preset pads, mixed argument types or the new layout described below. Windows 1.5 is coming.
+Windows 1.8.0 is coming soon. Until then, use [Windows 1.7.1](../../releases/tag/v1.7.1): it has everything below except **Hide Editor** and preset colours.
 
 ## Using OSC Sender
 
@@ -48,9 +48,11 @@ For example, `1, 0.5, "Lead vocal", true` sends an integer, a float, a string an
 - **Save as New…** saves the current message as a pad. The suggested name is the address and its arguments, such as `/fader/1 0.5`, so one address can have several presets.
 - **Click a pad** to send it once. **Cmd+1 to Cmd+9** (Ctrl+1 to Ctrl+9 on Windows) send pads 1 to 9.
 - **Cmd-click a pad** (Ctrl-click on Windows) to load it into the editor, change it, and click **Update**.
-- **Right-click a pad** to send, edit, rename or delete it.
+- **Right-click a pad** to send, edit, rename or delete it, or to give it a **Colour**.
+- **Pads / List** switches between a grid of pads and a list with one row per preset.
 - **Rearrange** lets you drag pads into a new order.
 - **Hide Presets** (Shift+Cmd+P) hides the pads and makes the window narrower. Cmd+1 to Cmd+9 still work.
+- **Hide Editor** does the opposite: it hides the message settings and the Send bar, leaving only the presets. **Show Editor** brings them back.
 
 Your settings and presets are saved automatically on your computer.
 
