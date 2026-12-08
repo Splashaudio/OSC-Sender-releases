@@ -16,8 +16,6 @@ OSC Sender is an app for sending Open Sound Control (OSC) messages over UDP, to 
 - Download `OSC-Sender-windows-<version>.zip`, extract it (right-click the zip, choose **Extract All**), and run **OSC_Sender.exe**.
 - If Windows SmartScreen warns about an unknown publisher, click **More info** ▸ **Run anyway**.
 
-Windows 1.8.0 is coming soon. Until then, use [Windows 1.7.1](../../releases/tag/v1.7.1): it has everything below except **Hide Editor** and preset colours.
-
 ## Using OSC Sender
 
 The message editor is on the left and your preset pads are on the right.
