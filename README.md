@@ -4,6 +4,8 @@ OSC Sender is an app for sending Open Sound Control (OSC) messages over UDP, to 
 
 **Download the latest version from [Releases](../../releases/latest).**
 
+![OSC Sender with the message editor on the left and coloured preset pads on the right](screenshots/main-window.png)
+
 ## Mac
 
 - Needs macOS 13 (Ventura) or later on Apple silicon (M1 or newer).
@@ -51,6 +53,13 @@ For example, `1, 0.5, "Lead vocal", true` sends an integer, a float, a string an
 - **Rearrange** lets you drag pads into a new order.
 - **Hide Presets** (Shift+Cmd+P) hides the pads and makes the window narrower. Cmd+1 to Cmd+9 still work.
 - **Hide Editor** does the opposite: it hides the message settings and the Send bar, leaving only the presets. **Show Editor** brings them back.
+
+<p>
+  <img src="screenshots/hide-editor.png" alt="Hide Editor: only the coloured preset pads are shown" height="420">
+  <img src="screenshots/hide-presets.png" alt="Hide Presets: only the message editor is shown" height="420">
+</p>
+
+*Left: **Hide Editor** leaves only the presets. Right: **Hide Presets** leaves only the message editor.*
 
 Your settings and presets are saved automatically on your computer.
 
