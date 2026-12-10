@@ -4,12 +4,16 @@ OSC Sender is an app for sending Open Sound Control (OSC) messages over UDP, to 
 
 **Download the latest version from [Releases](../../releases/latest).**
 
+OSC Sender is free. If you find it useful, you can [support it on Ko-fi](https://ko-fi.com/adamd9922).
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/adamd9922)
+
 ![OSC Sender with the message editor on the left and coloured preset pads on the right](screenshots/main-window.png)
 
 ## Mac
 
 - Needs macOS 13 (Ventura) or later on Apple silicon (M1 or newer).
-- Download `OSC-Sender-mac-<version>.zip` (for example `OSC-Sender-mac-1.8.0.zip`), unzip it, and move **OSC_Sender.app** to Applications.
+- Download `OSC-Sender-mac-<version>.zip` (for example `OSC-Sender-mac-1.8.1.zip`), unzip it, and move **OSC_Sender.app** to Applications.
 - The first time you open it, macOS may say it's from an unidentified developer. Right-click (or Control-click) the app, choose **Open**, then **Open** again. Or go to System Settings ▸ Privacy & Security and click **Open Anyway**.
 
 ## Windows

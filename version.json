@@ -1,9 +1,9 @@
 {
-  "version": "1.8.0",
-  "notes": "Hide Editor shows only your presets, and presets can now be given a colour from the right-click menu.",
+  "version": "1.8.1",
+  "notes": "A Support OSC Sender link (Ko-fi) and a link to the Splashaudio website at the bottom of the app.",
   "download": {
-    "mac": "https://github.com/Splashaudio/OSC-Sender-releases/releases/download/v1.8.0/OSC-Sender-mac-1.8.0.zip",
-    "windows": "https://github.com/Splashaudio/OSC-Sender-releases/releases/download/v1.8.0/OSC-Sender-windows-1.8.0.zip"
+    "mac": "https://github.com/Splashaudio/OSC-Sender-releases/releases/download/v1.8.1/OSC-Sender-mac-1.8.1.zip",
+    "windows": "https://github.com/Splashaudio/OSC-Sender-releases/releases/download/v1.8.1/OSC-Sender-windows-1.8.1.zip"
   },
   "page": "https://github.com/Splashaudio/OSC-Sender-releases/releases/latest"
 }
