@@ -2,9 +2,9 @@
 
 OSC Sender is an app for sending Open Sound Control (OSC) messages over UDP, to test or trigger lighting desks, sound and video software, and any other OSC device. Save the messages you use as preset pads and fire each one with a click or a keyboard shortcut.
 
-**Download the latest version from [Releases](../../releases/latest).**
+**Download the Mac and Windows versions from [Releases](../../releases/latest). On iPhone and iPad, get it from the [App Store](https://apps.apple.com/nz/app/osc-sender/id6848044329).**
 
-OSC Sender is free. If you find it useful, you can [support it on Ko-fi](https://ko-fi.com/adamd9922).
+OSC Sender for Mac and Windows is free. If you find it useful, you can [support it on Ko-fi](https://ko-fi.com/adamd9922).
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/adamd9922)
 
@@ -21,6 +21,19 @@ OSC Sender is free. If you find it useful, you can [support it on Ko-fi](https:/
 - Needs Windows 10 or 11 (64-bit). Nothing else to install.
 - Download `OSC-Sender-windows-<version>.zip`, extract it (right-click the zip, choose **Extract All**), and run **OSC_Sender.exe**.
 - If Windows SmartScreen warns about an unknown publisher, click **More info** ▸ **Run anyway**.
+
+## iPhone and iPad
+
+- Get it from the [App Store](https://apps.apple.com/nz/app/osc-sender/id6848044329). Needs iOS or iPadOS 17 or later.
+- It has the same message editor, argument types, colour-coded preset pads, list view and drag-to-reorder as the desktop app, plus light and dark mode and a larger layout on iPad. Tap a pad to send it, and long-press a pad to change its colour, edit or delete it.
+- The first time you send to a device on your network, iOS asks for **Local Network** access. Tap **Allow**. You can change this in Settings ▸ Privacy & Security ▸ Local Network.
+- **Send repeatedly** works as on the desktop: tick it, tap **Send** to start and **Stop** to end. iOS pauses apps in the background, so a repeating send stops when you leave the app.
+- Your presets and settings stay on your device. The app collects no data. See the [privacy policy](https://www.splashaudio.co.nz/osc-sender-ios-privacy.html).
+
+<p>
+  <img src="screenshots/ios-iphone.jpg" alt="OSC Sender on iPhone" height="420">
+  <img src="screenshots/ios-ipad.jpg" alt="OSC Sender on iPad" height="420">
+</p>
 
 ## Using OSC Sender
 
@@ -70,4 +83,5 @@ Your settings and presets are saved automatically on your computer.
 ## Troubleshooting
 
 - **Nothing arrives:** check the address and port match the receiver, that the receiver is listening for OSC over UDP, and that a firewall isn't blocking UDP. For software on the same computer, use `127.0.0.1`.
+- **Nothing arrives from iPhone or iPad:** check that Local Network access is allowed for OSC Sender in Settings, and that the device is on the same Wi-Fi network as the receiver.
 - **"Invalid settings":** the OSC address must start with `/`, quotes must be closed, and integers must be between -2147483648 and 2147483647 (use a float for bigger numbers).
