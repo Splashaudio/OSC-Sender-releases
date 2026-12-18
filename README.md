@@ -13,8 +13,9 @@ OSC Sender for Mac and Windows is free. If you find it useful, you can [support 
 ## Mac
 
 - Needs macOS 13 (Ventura) or later on Apple silicon (M1 or newer).
-- Download `OSC-Sender-mac-<version>.zip` (for example `OSC-Sender-mac-1.8.1.zip`), unzip it, and move **OSC_Sender.app** to Applications.
-- The first time you open it, macOS may say it's from an unidentified developer. Right-click (or Control-click) the app, choose **Open**, then **Open** again. Or go to System Settings ▸ Privacy & Security and click **Open Anyway**.
+- Download `OSC-Sender-mac-<version>.zip` (for example `OSC-Sender-mac-1.8.2.zip`), unzip it, and move **OSC_Sender.app** to Applications.
+- From version 1.8.2 the app is signed with an Apple Developer ID and notarized by Apple, so it opens with a double-click. macOS may ask you to confirm it was downloaded from the internet: click **Open**.
+- If you are on an older version (1.8.1 or earlier, signed only ad hoc), macOS may say it's from an unidentified developer. Right-click (or Control-click) the app, choose **Open**, then **Open** again, or go to System Settings ▸ Privacy & Security and click **Open Anyway**.
 
 ## Windows
 
