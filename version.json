@@ -1,9 +1,9 @@
 {
-  "version": "1.8.1",
-  "notes": "A Support OSC Sender link (Ko-fi) and a link to the Splashaudio website at the bottom of the app.",
+  "version": "1.8.2",
+  "notes": "The Mac app is now signed and notarized by Apple, so it opens without security warnings.",
   "download": {
-    "mac": "https://github.com/Splashaudio/OSC-Sender-releases/releases/download/v1.8.1/OSC-Sender-mac-1.8.1.zip",
-    "windows": "https://github.com/Splashaudio/OSC-Sender-releases/releases/download/v1.8.1/OSC-Sender-windows-1.8.1.zip"
+    "mac": "https://github.com/Splashaudio/OSC-Sender-releases/releases/download/v1.8.2/OSC-Sender-mac-1.8.2.zip",
+    "windows": "https://github.com/Splashaudio/OSC-Sender-releases/releases/download/v1.8.2/OSC-Sender-windows-1.8.2.zip"
   },
   "page": "https://github.com/Splashaudio/OSC-Sender-releases/releases/latest"
 }
